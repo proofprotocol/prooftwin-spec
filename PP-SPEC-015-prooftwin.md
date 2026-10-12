@@ -5,7 +5,7 @@
 **Version:** 0.1.0  
 **Date:** 2026-07-16  
 **Author:** Craig Thomas Ellrod  
-**License:** CC BY 4.0  
+**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY-ND 4.0 under Part S. See LICENSE.md.
 **Repository:** https://github.com/proofprotocol/prooftwin  
 
 ---
@@ -376,4 +376,4 @@ Proof Protocol specifications PP-SPEC-001 through PP-SPEC-010 establish the broa
 
 ---
 
-*© 2026 Craig Thomas Ellrod. Licensed under CC BY 4.0. ProofTwin, AgenTwin, ArenaTwin, ProofStamp, ProofRegister, Craig Ellrod, and Proof Economy are trademarks of Craig Thomas Ellrod.*
+*© 2026 Craig Thomas Ellrod. Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY-ND 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
