@@ -8,7 +8,6 @@ authors:
 version: "0.1"
 date-released: 2026-07-16
 doi: 10.5281/zenodo.21404841
-license-url: "https://github.com/proofprotocol/prooftwin-spec/blob/main/LICENSE.md"
 url: "https://proofprotocol.io"
 repository-code: "https://github.com/proofprotocol/prooftwin-spec"
 preferred-citation:
@@ -24,3 +23,5 @@ preferred-citation:
   doi: 10.5281/zenodo.21404841
   url: "https://github.com/proofprotocol/prooftwin-spec"
   license-url: "https://github.com/proofprotocol/prooftwin-spec/blob/main/LICENSE.md"
+license: Apache-2.0
+license-url: "LICENSE.md"
