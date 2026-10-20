@@ -345,7 +345,7 @@ Any ACR that produces per-case verdict output in structured JSON format is compa
 
 ## 12. Prior Art and Timestamps
 
-This specification was authored by Craig Thomas Ellrod. and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
+This specification was authored by Craig Thomas Ellrod and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
 
 Proof Protocol specifications PP-SPEC-001 through PP-SPEC-010 establish the broader Proof Economy framework within which ProofTwin operates.
 
