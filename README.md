@@ -63,9 +63,9 @@ Draft. Subject to change before v1.0.
 
 ## Authors
 
-Nebulonium, Inc. / HACKERverse®  
+Craig Thomas Ellrod  
 Craig Ellrod, Founder & CEO  
 
 ---
 
-*© 2026 Nebulonium, Inc. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*© 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).

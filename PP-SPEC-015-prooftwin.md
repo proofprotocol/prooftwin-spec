@@ -4,7 +4,7 @@
 **Status:** DRAFT  
 **Version:** 0.1.0  
 **Date:** 2026-07-16  
-**Author:** Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Repository:** https://github.com/proofprotocol/prooftwin  
 
@@ -345,7 +345,7 @@ Any ACR that produces per-case verdict output in structured JSON format is compa
 
 ## 12. Prior Art and Timestamps
 
-This specification was authored by Nebulonium, Inc. and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
+This specification was authored by Craig Thomas Ellrod and anchored to the NIST Randomness Beacon and Zenodo DOI registry on or before 2026-07-25.
 
 Proof Protocol specifications PP-SPEC-001 through PP-SPEC-010 establish the broader Proof Economy framework within which ProofTwin operates.
 
@@ -376,4 +376,4 @@ Proof Protocol specifications PP-SPEC-001 through PP-SPEC-010 establish the broa
 
 ---
 
-*© 2026 Nebulonium, Inc. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*© 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).

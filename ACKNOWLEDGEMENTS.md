@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-015 · ProofTwin™ - Agent Behavioral Attestation Layer
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
