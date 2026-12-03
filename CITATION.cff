@@ -19,7 +19,7 @@ preferred-citation:
   year: 2026
   month: 7
   publisher:
-    name: "Proof Economy Standards Alliance (PESA)"
+    name: "Zenodo"
   doi: 10.5281/zenodo.21404841
   url: "https://github.com/proofprotocol/prooftwin-spec"
   license-url: "https://github.com/proofprotocol/prooftwin-spec/blob/main/LICENSE.md"
