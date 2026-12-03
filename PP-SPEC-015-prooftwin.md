@@ -5,7 +5,7 @@
 **Version:** 0.1.0  
 **Date:** 2026-07-16  
 **Author:** Craig Thomas Ellrod  
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 **Repository:** https://github.com/proofprotocol/prooftwin  
 
 ---
@@ -376,4 +376,4 @@ Proof Protocol specifications PP-SPEC-001 through PP-SPEC-010 establish the broa
 
 ---
 
-*© 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*© 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).

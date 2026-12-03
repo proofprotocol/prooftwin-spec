@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-015  
 **Version:** 0.1 - Draft  
 **Status:** Draft  
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol/prooftwin-spec  
 **Published:** 2026-07-16  
@@ -68,4 +68,4 @@ Craig Ellrod, Founder & CEO
 
 ---
 
-*© 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*© 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
