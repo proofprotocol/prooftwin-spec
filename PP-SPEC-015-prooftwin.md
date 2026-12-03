@@ -367,7 +367,7 @@ Proof Protocol specifications PP-SPEC-001 through PP-SPEC-010 establish the broa
 
 - PP-SPEC-001: Proof Protocol Specification
 - PP-SPEC-006: Proof Efficacy Score (PES)
-- PP-SPEC-007: Agent-to-Agent Protocol (HV-A2P)
+- PP-SPEC-007: Agent-to-Agent Protocol (PP-A2P)
 - PP-SPEC-016: AgenTwin - Configurable Agent Under Test
 - PP-SPEC-017: PP-MCP Interface Standard (ProofTwin ↔ AgenTwin ↔ ASC)
 - NIST Randomness Beacon: https://beacon.nist.gov
